@@ -1,0 +1,17 @@
+What is PCA?
+	It is an supervised learning technique which comes under dimensionality reduction.
+	It reduces the number of features while preserving feature importance as much as possible.
+When to use PCA?
+	When multi-collinearity problem occurs.
+	To reduce high variance.
+	For 2D visualization
+SVC (to check the data is linearly seperable or not)
+Kmeans clustering (To visualize the clusters)
+Techniques it uses internally:
+1.	Variance
+2.	Co-variance
+3.	Standard Scaler
+4.	Eigen values and Eigen vectors
+Note: By using variance it preserves the important information.
+
+100 features --> 
