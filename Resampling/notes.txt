@@ -1,0 +1,79 @@
+Spam - 8000
+Not Spam - 1000
+
+
+Spam - 8000
+Not Spam - 8000
+
+
+What is resampling techniques?
+    It is an ML technique which helps to balance imbalance dataset by undersampling and oversampling techniques.
+
+When to use?
+    When the dataset is imbalanced 
+
+How to check?
+y.value_counts()
+
+Resampling techniques:
+1. undersampling
+2. oversampling
+3. hybridsampling(undersamping and oversampling)
+
+
+What is Undersampling?
+    It is a resampling technique which balance the dataset by removing the samples from the majority class labels. 
+
+Example: 
+
+Actual samples
+Pass - 10000(majority)
+Fail - 500(minority)
+
+After undersampling 
+Pass - 500
+Fail - 500
+
+
+Actual samples
+Pass - 10000(majority)
+Fail - 7000(minority)
+
+After undersampling 
+Pass - 7000
+Fail - 7000
+
+Here the samples happen from majority samples to minority samples
+
+Syntax:
+pip install imbalanced-learn 
+
+from imblearn.under_scaling import RandomUnderSampler
+
+
+
+What is oversampling?
+    It is a sampling technique which balances the dataset by adding the samples from minority class labels.
+
+
+Example: 
+
+Actual samples
+Pass - 10000(majority)
+Fail - 500(minority)
+
+After oversampling 
+Pass - 10000
+Fail - 10000
+
+
+Actual samples
+Pass - 8000(majority)
+Fail - 7000(minority)
+
+After oversampling 
+Pass - 8000
+Fail - 8000
+
+
+from imblearn.oversampling import SMOTE(synthetic minority oversampling technique)

@@ -1,0 +1,45 @@
+What is Clustering ?
+It is an Unsupervised learning technique and groups the similar patterns.
+Example:
+Customer-Segmentation
+Recommendation system
+    - Product
+    - Movie
+    - Food
+Kmeans
+
+K - number of clusters
+means - average
+
+
+What is Kmeans Clustering
+    it is an Unsupervised learning algorthim which comes under Clustering and groups the similar pattern by using distance formula(Eclidean).
+
+Note: Dataset 
+Age|Exp|Sal
+21 | 0 |15000
+25 | 2 |25000
+56 |20 |300000
+30 | 5 |100000
+35 |14 |200000
+
+k=2
+Centroids
+
+x2 y2 z2
+(25,2,25000) - c1
+(35,2,200000) - c1
+
+
+
+
+
+
+Isolation forest 
+
+What is Isolation forest?
+    It is am Unsupervised learning algorthim which comes under anomally detection (unusally patterns) and it detects unusall patterns
+    Example: fraud detection, outliers, scam detection
+
+    It comes under ensemble technique and it uses 100 decision trees by default
+    It selects best nodes and splits randomly 
